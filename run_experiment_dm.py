@@ -42,7 +42,7 @@ K = int(os.environ.get("N_BEAMS", 120))
 METHODS = [m.strip() for m in
            os.environ.get("METHODS", ",".join(R.NAMES)).split(",") if m.strip()]
 NANT = int(os.environ.get("N_ANT", 64))
-NRF = int(os.environ.get("N_RF", 8))
+NRF = R.rf_chains(M, B, NANT)
 
 
 def time_to_threshold(reg_only_cum, tau, hold=HOLD):
