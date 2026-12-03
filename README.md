@@ -67,7 +67,7 @@ random number is drawn.
 | `SIM_METHODS`, `SIM_SEED`, `OUT_DIR` | all, 0, `results` | method list, base seed, output directory |
 | `PTX_DBM`, `NF_DB` | 30, 7 | transmit power [dBm] and receiver noise figure [dB] |
 | `BLER_TABLE` | `nr_bler_table_v2.json` | which measured decoder table to use |
-| `N_RF` | `ceil(1.5*M/B)` | per-BS RF-chain cap, applied to every method; `0` disables it |
+| `N_RF` | `min(N, ceil(1.5*M/B))` | per-BS RF-chain cap, applied to every method; `0` disables it |
 | `BEAM_EXCLUSIVE` | 0 | `0` lets UEs share a codeword on orthogonal sub-channels; `1` = a codeword serves at most one UE per slot |
 | `FEEDBACK_P` | 1.0 | ACK/NACK feedback reliability |
 | `DM_MIN_PATHS` | 1 | minimum ray-traced paths per link at a UE position |
