@@ -75,7 +75,7 @@ def main():
     print(f"[cfg] {MODEL_NAME} scenario={DM_SCENARIO} T={T} iters={n_exp} "
           f"target={target} L={npaths} "
           f"P_tx={DM_PTX_DBM} dBm noise={DM_NOISE_DBM:.2f} dBm "
-          f"N_RF={rf_chains(M, nbs)} "
+          f"N_RF={rf_chains(M, nbs, Nant)} "
           f"bler={os.path.basename(BLER_TABLE_PATH)} methods={methods}",
           flush=True)
 
