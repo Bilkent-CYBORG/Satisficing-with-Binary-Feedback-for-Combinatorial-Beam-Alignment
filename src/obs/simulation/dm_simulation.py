@@ -69,7 +69,7 @@ def run(num_users=15, num_bs=3, N=64, K=120, T=10000, n_exp=5,
     from obs.config import NR_RATE_SET
     rate_set = np.array(NR_RATE_SET) if rate_set is None else rate_set
     methods = list(methods) if methods else list(NAMES)
-    n_rf = rf_chains(num_users, num_bs) if n_rf is None else n_rf
+    n_rf = rf_chains(num_users, num_bs, N) if n_rf is None else n_rf
     feedback_p = DM_FEEDBACK_P if feedback_p is None else float(feedback_p)
     beam_exclusive = (DM_BEAM_EXCLUSIVE if beam_exclusive is None
                       else int(beam_exclusive))
